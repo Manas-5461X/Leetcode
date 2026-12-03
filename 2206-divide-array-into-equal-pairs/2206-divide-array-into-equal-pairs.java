@@ -5,7 +5,7 @@ class Solution {
      - If everything gets paired, the set will become empty. 
 */
     public boolean divideArray(int[] nums) {
-        TreeSet<Integer> set = new TreeSet<>();
+        HashSet<Integer> set = new HashSet<>();
 
         for(int x : nums) {
             if(set.contains(x))
