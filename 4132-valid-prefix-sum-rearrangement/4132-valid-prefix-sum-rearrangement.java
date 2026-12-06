@@ -16,7 +16,7 @@ class Solution {
                 // if swapping last element is same as what we want to swap then swap other 
                 int j = i;
 
-                if (nums[i] == nums[n - 1]) {
+                if(nums[i] == nums[n - 1]){
                     j = 0;
                 }
 
