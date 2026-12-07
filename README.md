@@ -139,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Manas-5461X/Leetcode/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Manas-5461X/Leetcode/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Manas-5461X/Leetcode/tree/master/0205-isomorphic-strings) |
+| [0208-implement-trie-prefix-tree](https://github.com/Manas-5461X/Leetcode/tree/master/0208-implement-trie-prefix-tree) |
 | [0217-contains-duplicate](https://github.com/Manas-5461X/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Manas-5461X/Leetcode/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/Manas-5461X/Leetcode/tree/master/0290-word-pattern) |
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/Manas-5461X/Leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Manas-5461X/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0205-isomorphic-strings](https://github.com/Manas-5461X/Leetcode/tree/master/0205-isomorphic-strings) |
+| [0208-implement-trie-prefix-tree](https://github.com/Manas-5461X/Leetcode/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/Manas-5461X/Leetcode/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/Manas-5461X/Leetcode/tree/master/0290-word-pattern) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Manas-5461X/Leetcode/tree/master/0297-serialize-and-deserialize-binary-tree) |
@@ -585,6 +587,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0208-implement-trie-prefix-tree](https://github.com/Manas-5461X/Leetcode/tree/master/0208-implement-trie-prefix-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Manas-5461X/Leetcode/tree/master/0297-serialize-and-deserialize-binary-tree) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -687,4 +690,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Manas-5461X/Leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+## Trie
+|  |
+| ------- |
+| [0208-implement-trie-prefix-tree](https://github.com/Manas-5461X/Leetcode/tree/master/0208-implement-trie-prefix-tree) |
 <!---LeetCode Topics End-->
