@@ -1,41 +1,13 @@
 class Solution {
-
-    class TrieNode {
-        TrieNode[] children = new TrieNode[26];
-        boolean isEnd = false;
-        int count = 0;
-    }
-
-    TrieNode root = new TrieNode();
-
     public String longestCommonPrefix(String[] strs) {
-        TrieNode curr = root ;
-        for(int i = 0; i < strs.length; i++) {
-            insert(strs[i]);
-        }
+        String prefix = strs[0];
 
-        for(int i = 0; i < strs[0].length(); i++) {
-            if(curr.count != 1 || curr.isEnd) {
-                return strs[0].substring(0, i);
+        for (int i = 1; i < strs.length; i++) {
+            while (!strs[i].startsWith(prefix)) {
+                prefix = prefix.substring(0, prefix.length() - 1);
+                if (prefix.isEmpty()) return "";
             }
-            curr = curr.children[strs[0].charAt(i) - 'a'];
         }
-
-        return strs[0];
-    }
-
-    public void insert(String word) {
-        TrieNode curr = root;
-        for(int i = 0; i < word.length(); i++) {
-            int index = word.charAt(i) - 'a';
-
-            if(curr.children[index] == null) {
-                curr.children[index] = new TrieNode();
-                curr.count++;
-            }
-
-            curr = curr.children[index];
-        }
-        curr.isEnd = true;
+        return prefix;
     }
 }
