@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0477-total-hamming-distance](https://github.com/Manas-5461X/Leetcode/tree/master/0477-total-hamming-distance) |
 | [0509-fibonacci-number](https://github.com/Manas-5461X/Leetcode/tree/master/0509-fibonacci-number) |
 | [0829-consecutive-numbers-sum](https://github.com/Manas-5461X/Leetcode/tree/master/0829-consecutive-numbers-sum) |
+| [1753-maximum-score-from-removing-stones](https://github.com/Manas-5461X/Leetcode/tree/master/1753-maximum-score-from-removing-stones) |
 | [2235-add-two-integers](https://github.com/Manas-5461X/Leetcode/tree/master/2235-add-two-integers) |
 | [2396-strictly-palindromic-number](https://github.com/Manas-5461X/Leetcode/tree/master/2396-strictly-palindromic-number) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Manas-5461X/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Manas-5461X/Leetcode/tree/master/0011-container-with-most-water) |
 | [0409-longest-palindrome](https://github.com/Manas-5461X/Leetcode/tree/master/0409-longest-palindrome) |
 | [0678-valid-parenthesis-string](https://github.com/Manas-5461X/Leetcode/tree/master/0678-valid-parenthesis-string) |
+| [1753-maximum-score-from-removing-stones](https://github.com/Manas-5461X/Leetcode/tree/master/1753-maximum-score-from-removing-stones) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Manas-5461X/Leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 ## String
 |  |
@@ -704,6 +706,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1046-last-stone-weight](https://github.com/Manas-5461X/Leetcode/tree/master/1046-last-stone-weight) |
+| [1753-maximum-score-from-removing-stones](https://github.com/Manas-5461X/Leetcode/tree/master/1753-maximum-score-from-removing-stones) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Manas-5461X/Leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/Manas-5461X/Leetcode/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 ## Trie
