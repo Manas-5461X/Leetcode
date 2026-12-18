@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Manas-5461X/Leetcode/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Manas-5461X/Leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/Manas-5461X/Leetcode/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
+| [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/Manas-5461X/Leetcode/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Manas-5461X/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 ## Simulation
 |  |
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Manas-5461X/Leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Manas-5461X/Leetcode/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/Manas-5461X/Leetcode/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
+| [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/Manas-5461X/Leetcode/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 ## Math
 |  |
 | ------- |
@@ -135,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1753-maximum-score-from-removing-stones](https://github.com/Manas-5461X/Leetcode/tree/master/1753-maximum-score-from-removing-stones) |
 | [2235-add-two-integers](https://github.com/Manas-5461X/Leetcode/tree/master/2235-add-two-integers) |
 | [2396-strictly-palindromic-number](https://github.com/Manas-5461X/Leetcode/tree/master/2396-strictly-palindromic-number) |
+| [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/Manas-5461X/Leetcode/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Manas-5461X/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 ## Brainteaser
 |  |
@@ -730,6 +733,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2530-maximal-score-after-applying-k-operations](https://github.com/Manas-5461X/Leetcode/tree/master/2530-maximal-score-after-applying-k-operations) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Manas-5461X/Leetcode/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/Manas-5461X/Leetcode/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
+| [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/Manas-5461X/Leetcode/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 ## Trie
 |  |
 | ------- |
