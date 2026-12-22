@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/Manas-5461X/Leetcode/tree/master/2476-closest-nodes-queries-in-a-binary-search-tree) |
 | [2530-maximal-score-after-applying-k-operations](https://github.com/Manas-5461X/Leetcode/tree/master/2530-maximal-score-after-applying-k-operations) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Manas-5461X/Leetcode/tree/master/2558-take-gifts-from-the-richest-pile) |
+| [2563-count-the-number-of-fair-pairs](https://github.com/Manas-5461X/Leetcode/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Manas-5461X/Leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/Manas-5461X/Leetcode/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/Manas-5461X/Leetcode/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
@@ -221,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/Manas-5461X/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Manas-5461X/Leetcode/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2396-strictly-palindromic-number](https://github.com/Manas-5461X/Leetcode/tree/master/2396-strictly-palindromic-number) |
+| [2563-count-the-number-of-fair-pairs](https://github.com/Manas-5461X/Leetcode/tree/master/2563-count-the-number-of-fair-pairs) |
 ## Binary Search
 |  |
 | ------- |
@@ -248,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1552-magnetic-force-between-two-balls](https://github.com/Manas-5461X/Leetcode/tree/master/1552-magnetic-force-between-two-balls) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Manas-5461X/Leetcode/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/Manas-5461X/Leetcode/tree/master/2476-closest-nodes-queries-in-a-binary-search-tree) |
+| [2563-count-the-number-of-fair-pairs](https://github.com/Manas-5461X/Leetcode/tree/master/2563-count-the-number-of-fair-pairs) |
 ## Recursion
 |  |
 | ------- |
@@ -328,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Manas-5461X/Leetcode/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Manas-5461X/Leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2418-sort-the-people](https://github.com/Manas-5461X/Leetcode/tree/master/2418-sort-the-people) |
+| [2563-count-the-number-of-fair-pairs](https://github.com/Manas-5461X/Leetcode/tree/master/2563-count-the-number-of-fair-pairs) |
 ## Bit Manipulation
 |  |
 | ------- |
