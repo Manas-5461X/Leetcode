@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2563-count-the-number-of-fair-pairs](https://github.com/Manas-5461X/Leetcode/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Manas-5461X/Leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2974-minimum-number-game](https://github.com/Manas-5461X/Leetcode/tree/master/2974-minimum-number-game) |
+| [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/Manas-5461X/Leetcode/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/Manas-5461X/Leetcode/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/Manas-5461X/Leetcode/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Manas-5461X/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
