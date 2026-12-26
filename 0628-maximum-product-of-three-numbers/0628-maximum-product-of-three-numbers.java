@@ -1,21 +1,12 @@
 class Solution {
     public int maximumProduct(int[] nums) {
-        PriorityQueue<Integer> maxHeap = new PriorityQueue<>(Collections.reverseOrder());
+        Arrays.sort(nums);
 
-        PriorityQueue<Integer> minHeap = new PriorityQueue<>();
+        int n = nums.length;
 
-        for(int x : nums) {
-            maxHeap.add(x);
-            minHeap.add(x);
-        }
+        int p1 = nums[n-1] * nums[n-2] * nums[n-3];
+        int p2 = nums[n-1] * nums[0] * nums[1];
 
-        int a = maxHeap.poll();
-        int b = maxHeap.poll();
-        int c = maxHeap.poll();
-
-        int x = minHeap.poll();
-        int y = minHeap.poll();
-
-        return Math.max(a * b * c, a * x * y);
+        return Math.max(p1, p2);
     }
 }
