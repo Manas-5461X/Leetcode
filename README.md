@@ -151,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/Manas-5461X/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0829-consecutive-numbers-sum](https://github.com/Manas-5461X/Leetcode/tree/master/0829-consecutive-numbers-sum) |
 | [0973-k-closest-points-to-origin](https://github.com/Manas-5461X/Leetcode/tree/master/0973-k-closest-points-to-origin) |
+| [1154-day-of-the-year](https://github.com/Manas-5461X/Leetcode/tree/master/1154-day-of-the-year) |
 | [1753-maximum-score-from-removing-stones](https://github.com/Manas-5461X/Leetcode/tree/master/1753-maximum-score-from-removing-stones) |
 | [2235-add-two-integers](https://github.com/Manas-5461X/Leetcode/tree/master/2235-add-two-integers) |
 | [2396-strictly-palindromic-number](https://github.com/Manas-5461X/Leetcode/tree/master/2396-strictly-palindromic-number) |
@@ -318,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/Manas-5461X/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0709-to-lower-case](https://github.com/Manas-5461X/Leetcode/tree/master/0709-to-lower-case) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Manas-5461X/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1154-day-of-the-year](https://github.com/Manas-5461X/Leetcode/tree/master/1154-day-of-the-year) |
 | [1189-maximum-number-of-balloons](https://github.com/Manas-5461X/Leetcode/tree/master/1189-maximum-number-of-balloons) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Manas-5461X/Leetcode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/Manas-5461X/Leetcode/tree/master/2185-counting-words-with-a-given-prefix) |
