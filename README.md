@@ -156,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1753-maximum-score-from-removing-stones](https://github.com/Manas-5461X/Leetcode/tree/master/1753-maximum-score-from-removing-stones) |
 | [2235-add-two-integers](https://github.com/Manas-5461X/Leetcode/tree/master/2235-add-two-integers) |
 | [2396-strictly-palindromic-number](https://github.com/Manas-5461X/Leetcode/tree/master/2396-strictly-palindromic-number) |
+| [2729-check-if-the-number-is-fascinating](https://github.com/Manas-5461X/Leetcode/tree/master/2729-check-if-the-number-is-fascinating) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/Manas-5461X/Leetcode/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Manas-5461X/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3894-traffic-signal-color](https://github.com/Manas-5461X/Leetcode/tree/master/3894-traffic-signal-color) |
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2336-smallest-number-in-infinite-set](https://github.com/Manas-5461X/Leetcode/tree/master/2336-smallest-number-in-infinite-set) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Manas-5461X/Leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2418-sort-the-people](https://github.com/Manas-5461X/Leetcode/tree/master/2418-sort-the-people) |
+| [2729-check-if-the-number-is-fascinating](https://github.com/Manas-5461X/Leetcode/tree/master/2729-check-if-the-number-is-fascinating) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Manas-5461X/Leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Two Pointers
 |  |
