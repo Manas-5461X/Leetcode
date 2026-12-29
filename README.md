@@ -152,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0829-consecutive-numbers-sum](https://github.com/Manas-5461X/Leetcode/tree/master/0829-consecutive-numbers-sum) |
 | [0973-k-closest-points-to-origin](https://github.com/Manas-5461X/Leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [1154-day-of-the-year](https://github.com/Manas-5461X/Leetcode/tree/master/1154-day-of-the-year) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Manas-5461X/Leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/Manas-5461X/Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/Manas-5461X/Leetcode/tree/master/1716-calculate-money-in-leetcode-bank) |
 | [1753-maximum-score-from-removing-stones](https://github.com/Manas-5461X/Leetcode/tree/master/1753-maximum-score-from-removing-stones) |
