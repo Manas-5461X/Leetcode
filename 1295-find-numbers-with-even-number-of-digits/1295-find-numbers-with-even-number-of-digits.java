@@ -1,20 +1,17 @@
 class Solution {
     public int findNumbers(int[] nums) {
-        int evendigit = 0;
+        int evenDigit = 0;
 
         for(int i = 0; i < nums.length; i++) {
-            int count = 0;
+            int count = (int) Math.log10(nums[i]) + 1;
 
-            while(nums[i] > 0) {
-                count++;
-                nums[i] /= 10;
-            }
-
-            if (count % 2 == 0) {
-                evendigit++;
+            if(count % 2 == 0) {
+                evenDigit++;
             }
         }
 
-        return evendigit;
+        return evenDigit;
     }
 }
+
+// for any positve integer n , integer value of (log10(n) + 1) will give number of digits thats cool 
