@@ -173,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2396-strictly-palindromic-number](https://github.com/Manas-5461X/Leetcode/tree/master/2396-strictly-palindromic-number) |
 | [2413-smallest-even-multiple](https://github.com/Manas-5461X/Leetcode/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/Manas-5461X/Leetcode/tree/master/2469-convert-the-temperature) |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/Manas-5461X/Leetcode/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2525-categorize-box-according-to-criteria](https://github.com/Manas-5461X/Leetcode/tree/master/2525-categorize-box-according-to-criteria) |
 | [2729-check-if-the-number-is-fascinating](https://github.com/Manas-5461X/Leetcode/tree/master/2729-check-if-the-number-is-fascinating) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/Manas-5461X/Leetcode/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
